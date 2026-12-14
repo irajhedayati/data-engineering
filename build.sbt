@@ -5,7 +5,7 @@ val AvroVersion = "1.12.2"
 val CirceVersion = "0.14.10"
 val EnumeratumCirceVersion = "1.9.9"
 val LogbackVersion = "1.6.8"
-val ScalaLoggingVersion = "3.9.6"
+val ScalaLoggingVersion = "4.0.0"
 val SttpVersion = "3.11.0"
 val TapirVersion = "1.11.19"
 
