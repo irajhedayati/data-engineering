@@ -4,7 +4,7 @@ val AvroVersion = "1.12.2"
 // https://github.com/lloydmeta/enumeratum/blob/master/project/Versions.scala#L18
 val CirceVersion = "0.14.10"
 val EnumeratumCirceVersion = "1.9.9"
-val LogbackVersion = "1.6.8"
+val LogbackVersion = "1.6.10"
 val ScalaLoggingVersion = "4.0.0"
 val SttpVersion = "3.11.0"
 val TapirVersion = "1.11.19"
