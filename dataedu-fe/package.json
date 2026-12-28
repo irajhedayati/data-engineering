@@ -34,7 +34,7 @@
     "@vue/eslint-config-standard": "^9.0.1",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "vue-eslint-parser": "^10.5.1"
   }
 }
